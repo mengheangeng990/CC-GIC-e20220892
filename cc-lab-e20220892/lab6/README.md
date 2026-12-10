@@ -62,5 +62,5 @@ AI suggested using PUT events to avoid repeated Lambda execution. I checked this
 
 ## Clean up
 
-- [ ] Lambda function deleted.
-- [ ] S3 bucket emptied and deleted.
+- [ Done ] Lambda function deleted.
+- [ Done ] S3 bucket emptied and deleted.

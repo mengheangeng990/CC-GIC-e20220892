@@ -107,7 +107,7 @@ DynamoDB is a NoSQL database designed for fast access to data using keys. It can
 
 Complete these tasks after finishing the lab and saving all screenshots.
 
-- [ ] EC2 instance terminated and `aws-database-options-security-group` deleted.
-- [ ] RDS instance `aws-dbo-sql` and Aurora cluster `aws-dbo-aurora` deleted.
-- [ ] S3 bucket emptied and deleted.
-- [ ] DynamoDB table `posts` deleted.
+- [ Done ] EC2 instance terminated and `aws-database-options-security-group` deleted.
+- [ Done ] RDS instance `aws-dbo-sql` and Aurora cluster `aws-dbo-aurora` deleted.
+- [ Done ] S3 bucket emptied and deleted.
+- [ Done ] DynamoDB table `posts` deleted.

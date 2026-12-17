@@ -87,5 +87,5 @@ I used ChatGPT to guide me through the AWS setup and explain the API configurati
 
 ## Clean up
 
-- [ ] `FruitsAPI` deleted.
-- [ ] `Fruits` table deleted.
+- [ X ] `FruitsAPI` deleted.
+- [ X ] `Fruits` table deleted.
